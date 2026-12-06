@@ -8,8 +8,8 @@ def afficher_menu():
     print("2. Afficher les contacts")
     print("3. Rechercher un contact")
     print("4. Supprimer un contact")
-    print("5. Quitter")
-
+    print("5. Modifier un contact")
+    print("6. Quitter")
 def ajouter_contact():
     nom = input("Nom : ")
     telephone = input("Telephone : ")
@@ -61,6 +61,18 @@ def supprimer_contact():
 
     print("Contact introuvable.")
 
+def modifier_contact():
+    nom_modifier = input("Entrer le nom du contact a modifier : ")
+
+    for contact in contacts:
+        if contact["nom"].lower() == nom_modifier.lower():
+            contact["telephone"] = input("Nouveau telephone : ")
+            contact["email"] = input("Nouvel email : ")
+            print("Contact modifie avec succes !")
+            return
+
+    print("Contact introuvable.")
+
 def menu():
     while True:
         afficher_menu()
@@ -76,6 +88,8 @@ def menu():
         elif choix == "4":
             supprimer_contact()
         elif choix == "5":
+            modifier_contact()
+        elif choix == "6":
             print("Au revoir !")
             break
         else:
