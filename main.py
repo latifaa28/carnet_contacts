@@ -1,17 +1,21 @@
 # Carnet de contacts
 
-contacts = []
 import json
+
 def charger_contacts():
     try:
         with open("contacts.json", "r") as fichier:
             return json.load(fichier)
     except FileNotFoundError:
         return []
-contacts = charger_contacts()
+
 def sauvegarder_contacts():
     with open("contacts.json", "w") as fichier:
         json.dump(contacts, fichier, indent=4)
+
+contacts = charger_contacts()
+
+
 def afficher_menu():
     print("\n===== CARNET DE CONTACTS =====")
     print("1. Ajouter un contact")
@@ -20,6 +24,8 @@ def afficher_menu():
     print("4. Supprimer un contact")
     print("5. Modifier un contact")
     print("6. Quitter")
+
+
 def ajouter_contact():
     nom = input("Nom : ")
     telephone = input("Telephone : ")
@@ -35,6 +41,7 @@ def ajouter_contact():
     sauvegarder_contacts()
     print("Contact ajoute avec succes !")
 
+
 def afficher_contacts():
     if len(contacts) == 0:
         print("Aucun contact.")
@@ -44,6 +51,7 @@ def afficher_contacts():
             print("Nom :", contact["nom"])
             print("Telephone :", contact["telephone"])
             print("Email :", contact["email"])
+
 
 def rechercher_contact():
     nom_recherche = input("Entrer le nom a rechercher : ")
@@ -61,6 +69,7 @@ def rechercher_contact():
     if not trouve:
         print("Contact introuvable.")
 
+
 def supprimer_contact():
     nom_supprimer = input("Entrer le nom du contact a supprimer : ")
 
@@ -72,6 +81,7 @@ def supprimer_contact():
             return
 
     print("Contact introuvable.")
+
 
 def modifier_contact():
     nom_modifier = input("Entrer le nom du contact a modifier : ")
@@ -85,6 +95,7 @@ def modifier_contact():
             return
 
     print("Contact introuvable.")
+
 
 def menu():
     while True:
@@ -107,5 +118,6 @@ def menu():
             break
         else:
             print("Choix invalide.")
+
 
 menu()
