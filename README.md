@@ -1,52 +1,34 @@
-\# Carnet de Contacts
+# Carnet de Contacts
 
+## Description
 
+Ce projet est une application Python qui permet de gérer une liste de contacts avec sauvegarde des données dans un fichier JSON.
 
-\## Description
+## Fonctionnalités
 
-Ce projet est une application Python qui permet de gérer une liste de contacts.
+- Ajouter un contact (nom, téléphone et email).
+- Afficher tous les contacts.
+- Rechercher un contact par son nom.
+- Supprimer un contact par son nom.
+- Modifier un contact.
+- Sauvegarder automatiquement les contacts dans un fichier JSON.
+- Charger les contacts enregistrés au démarrage du programme.
 
+## Technologies utilisées
 
+- Python
+- JSON
+- Git
+- GitHub
 
-\## Fonctionnalités
-
-\- Ajouter un contact (nom, téléphone et email).
-
-\- Afficher tous les contacts.
-
-\- Rechercher un contact par son nom.
-
-\- Supprimer un contact par son nom.
-
-
-
-\## Technologies utilisées
-
-\- Python
-
-\- Git
-
-\- GitHub
-
-
-
-\## Exécution
+## Exécution
 
 Pour lancer le programme, exécuter la commande :
 
+    python main.py
 
-
-```bash
-
-python main.py
-
-```
-
-
-
-\## Réalisation
+## Réalisation
 
 Projet réalisé dans le cadre du module Outils collaboratifs (Git/GitHub).
 
 Licence Business Data Analysis – 1ère année.
-
