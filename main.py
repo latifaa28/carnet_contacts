@@ -1,7 +1,17 @@
 # Carnet de contacts
 
 contacts = []
-
+import json
+def charger_contacts():
+    try:
+        with open("contacts.json", "r") as fichier:
+            return json.load(fichier)
+    except FileNotFoundError:
+        return []
+contacts = charger_contacts()
+def sauvegarder_contacts():
+    with open("contacts.json", "w") as fichier:
+        json.dump(contacts, fichier, indent=4)
 def afficher_menu():
     print("\n===== CARNET DE CONTACTS =====")
     print("1. Ajouter un contact")
@@ -22,6 +32,7 @@ def ajouter_contact():
     }
 
     contacts.append(contact)
+    sauvegarder_contacts()
     print("Contact ajoute avec succes !")
 
 def afficher_contacts():
@@ -56,6 +67,7 @@ def supprimer_contact():
     for contact in contacts:
         if contact["nom"].lower() == nom_supprimer.lower():
             contacts.remove(contact)
+            sauvegarder_contacts()
             print("Contact supprime avec succes !")
             return
 
@@ -68,6 +80,7 @@ def modifier_contact():
         if contact["nom"].lower() == nom_modifier.lower():
             contact["telephone"] = input("Nouveau telephone : ")
             contact["email"] = input("Nouvel email : ")
+            sauvegarder_contacts()
             print("Contact modifie avec succes !")
             return
 
