@@ -2,6 +2,7 @@
 
 import json
 
+
 def charger_contacts():
     try:
         with open("contacts.json", "r") as fichier:
@@ -9,9 +10,11 @@ def charger_contacts():
     except FileNotFoundError:
         return []
 
+
 def sauvegarder_contacts():
     with open("contacts.json", "w") as fichier:
         json.dump(contacts, fichier, indent=4)
+
 
 contacts = charger_contacts()
 
