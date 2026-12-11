@@ -32,4 +32,6 @@ Pour lancer le programme, exécuter la commande :
 Projet réalisé dans le cadre du module Outils collaboratifs (Git/GitHub).
 
 Licence Business Data Analysis – 1ère année.
+Modification branche latifa
+
 Modification branche main
