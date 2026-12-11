@@ -35,3 +35,13 @@ Licence Business Data Analysis – 1ère année.
 Modification branche latifa
 
 Modification branche main
+
+## Checklist / Auto-évaluation
+
+- [x] Création du dépôt GitHub.
+- [x] Création des branches de travail.
+- [x] Création de Pull Requests.
+- [x] Fusion des Pull Requests dans main.
+- [x] Résolution d'un conflit sur GitHub.
+- [x] Mise à jour du README.md.
+- [x] Utilisation de Git et GitHub pour gérer le projet.
